@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 68" width="1200" height="68" role="img" aria-label="Footer">
+  <defs>
+    <linearGradient id="f-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#0284c7" stop-opacity="0.6"/>
+      <stop offset="75%" stop-color="#7c3aed" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="68" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="160" y="16" width="880" height="1.5" fill="url(#f-line-l)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#64748b" font-size="12" letter-spacing="2" class="mono">AUTOMATE THE BORING · BUILD THINGS THAT LAST · WWXSEO</text>
+</svg>
